@@ -1,0 +1,92 @@
+.catalog-container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px;
+    text-align:center;
+    }
+    
+    /* кнопка назад */
+    
+    .back-button{
+    margin-bottom:20px;
+    padding:8px 16px;
+    border:none;
+    background:#4CAF50;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    }
+    
+    .back-button:hover{
+    background:#45a049;
+    }
+    
+    /* поиск */
+    
+    .catalog-search{
+    margin-bottom:30px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    align-items:center;
+    }
+    
+    .catalog-search input{
+    padding:10px;
+    width:300px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    }
+    
+    .search-count{
+    color:gray;
+    }
+    
+    /* сетка книг */
+    
+    .books-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    justify-items:center;
+    }
+
+    .book-cover{
+        width:120px;
+        height:180px;
+        object-fit:cover;
+        margin-bottom:15px;
+        border-radius:6px;
+        }
+
+        .book-status {
+            margin: 5px 0;
+            font-weight: bold;
+          }
+          
+          .book-status.available {
+            color: green;
+          }
+          
+          .book-status.reserved {
+            color: red;
+          }
+          
+          .book-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+          }
+          
+          .reserve-button {
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+          }
+          
+          .reserve-button:hover {
+            background: #e68900;
+          }
